@@ -1,0 +1,3 @@
+interface WishlistItem {
+  id: string;
+}
